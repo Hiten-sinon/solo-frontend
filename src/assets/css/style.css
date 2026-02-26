@@ -2458,11 +2458,13 @@ ul#uncontrolled-tab-example button.active {
   transform: translateY(20px);
   transition: 0.3s ease;
   top: 0;
+  border-radius: 20px;
 }
 
 .team-content:hover .team-title {
   opacity: 1;
   transform: translateY(0);
+  border-radius: 20px;
 }
 
 input#CV {
