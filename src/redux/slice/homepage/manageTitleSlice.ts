@@ -10,6 +10,8 @@ export interface ManageTitle {
   button_name_en: string | null;
   button_name_ar: string | null;
   button_link: string | null;
+  other_en?: string | null;
+  other_ar?: string | null;
   slug: string;
 }
 

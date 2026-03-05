@@ -1,7 +1,6 @@
 import React, { useEffect } from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import { Link, useParams } from "react-router-dom";
-import print from "../../assets/images/print.png";
 import copy from "../../assets/images/copy.png";
 import Quotes from "../../assets/images/inverted-commas.png";
 import Slider from "react-slick";
@@ -34,8 +33,6 @@ const BlogDetails: React.FC = () => {
       .then(() => showSuccess(t('BlogDetails.link_copied')))
       .catch(() => showError(t('BlogDetails.link_copy_failed')));
   };
-
-  const handlePrint = () => window.print();
 
   const blogImgSlider = {
     dots: true,
@@ -97,6 +94,15 @@ const BlogDetails: React.FC = () => {
     blogdetail.banner_image5_url,
   ].filter((img): img is string => !!img);
 
+  const mainTitle = isArabic ? blogdetail.blog_title_ar : blogdetail.blog_title_en;
+  const mainDescription = isArabic ? blogdetail.description_ar : blogdetail.description_en;
+  const contentTitle = isArabic
+    ? blogdetail.content_title_ar || blogdetail.content_title_en || t('BlogDetails.quotes_heading')
+    : blogdetail.content_title_en || blogdetail.content_title_ar || t('BlogDetails.quotes_heading');
+  const contentDescription = isArabic
+    ? blogdetail.content_description_ar || blogdetail.content_description_en || ""
+    : blogdetail.content_description_en || blogdetail.content_description_ar || "";
+
   return (
     <div>
       <Container>
@@ -104,11 +110,11 @@ const BlogDetails: React.FC = () => {
           <Row>
             <Col lg={1} md={1} sm={12} xs={12}>
               <ul className="blog-details-iconlist">
-                <li>
+                {/* <li>
                   <Link to="#" onClick={handlePrint}>
                     <img src={print} alt="print_icon" />
                   </Link>
-                </li>
+                </li> */}
                 <li>
                   <Link to="#" onClick={handleCopyLink}>
                     <img src={copy} alt="copy_icon" />
@@ -118,8 +124,8 @@ const BlogDetails: React.FC = () => {
             </Col>
             <Col lg={11} md={11} sm={12} xs={12}>
               <div className="blog-details-content">
-                <h3>{isArabic ? (blogdetail as any).blog_title_ar : (blogdetail as any).blog_title_en}</h3>
-                <p>{isArabic ? (blogdetail as any).description_ar : (blogdetail as any).description_en}</p>
+                <h3>{mainTitle}</h3>
+                <p>{mainDescription}</p>
 
                 {/* Image Slider */}
                 <div className="blog-img-slider">
@@ -134,18 +140,10 @@ const BlogDetails: React.FC = () => {
 
                 <div className="blog-details-quotes">
                   <img src={Quotes} alt={t('BlogDetails.quotes_alt')} />
-                  <h3>{t('BlogDetails.quotes_heading')}</h3>
+                  <h3>{contentTitle}</h3>
                 </div>
 
-                <p>
-                  Consectetur adipiscing elit, sed do eiusmod tempor incididunt
-                  ut labore et dolore magna aliqua. Ut enim ad minim veniam,
-                  quis nostrud exercitation ullamco laboris nisi ut aliquip ex
-                  ea commodo consequat. Duis aute irure dolor in reprehenderit
-                  in voluptate velit esse cillum dolore eu fugiat nulla
-                  pariatur. Excepteur sint occaecat cupidatat non proident, sunt
-                  in culpa qui officia deserunt mollit anim id est laborum.
-                </p>
+                <p>{contentDescription}</p>
               </div>
             </Col>
           </Row>
@@ -159,7 +157,7 @@ const BlogDetails: React.FC = () => {
                     <div className="blog-item">
                       <img src={blog.images_url} alt={t('BlogDetails.recent_image_alt')} />
                       <div className="blog-text-list">
-                        <h3>{isArabic ? (blog as any).blog_title_ar : (blog as any).blog_title_en}</h3>
+                        <h3>{isArabic ? blog.blog_title_ar : blog.blog_title_en}</h3>
                       </div>
                     </div>
               </Link>

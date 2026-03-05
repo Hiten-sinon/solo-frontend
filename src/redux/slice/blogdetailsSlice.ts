@@ -8,6 +8,10 @@ interface BlogDetail {
   blog_title_ar: string;
   description_en: string;
   description_ar: string;
+  content_title_en?: string | null;
+  content_title_ar?: string | null;
+  content_description_en?: string | null;
+  content_description_ar?: string | null;
   author_en: string;
   author_ar: string;
   images_url: string;

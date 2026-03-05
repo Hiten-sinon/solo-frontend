@@ -17,17 +17,17 @@ const TabbingDesign = () => {
     const dispatch = useDispatch<AppDispatch>();
     const inquiryState = useSelector((state: RootState) => state.inquiry);
     const designExamples: DesignExamples = {
-        Andalusian: [
-            "/DesignFormPhotos/Bohemian/IMG_3174.JPEG",
-            "/DesignFormPhotos/Bohemian/IMG_3175.JPEG",
-            "/DesignFormPhotos/Bohemian/IMG_3176.JPEG",
-            "/DesignFormPhotos/Bohemian/IMG_3177.JPEG",
-            "/DesignFormPhotos/Bohemian/IMG_3178.JPEG",
-            "/DesignFormPhotos/Bohemian/IMG_3180.JPEG",
-            "/DesignFormPhotos/Bohemian/IMG_3181.JPEG",
-            "/DesignFormPhotos/Bohemian/IMG_3182.JPEG",
-            "/DesignFormPhotos/Bohemian/IMG_3183.JPEG",
-            "/DesignFormPhotos/Bohemian/IMG_3184.JPEG",
+        Modern: [
+            "/DesignFormPhotos/Modern/IMG_3110.JPEG",
+            "/DesignFormPhotos/Modern/IMG_3111.JPEG",
+            "/DesignFormPhotos/Modern/IMG_3112.JPEG",
+            "/DesignFormPhotos/Modern/IMG_3113.JPEG",
+            "/DesignFormPhotos/Modern/IMG_3114.JPEG",
+            "/DesignFormPhotos/Modern/IMG_3115.JPEG",
+            "/DesignFormPhotos/Modern/IMG_3116.JPEG",
+            "/DesignFormPhotos/Modern/IMG_3117.JPEG",
+            "/DesignFormPhotos/Modern/IMG_3118.JPEG",
+            "/DesignFormPhotos/Modern/IMG_3120.JPEG",
         ],
         Classic: [
             "/DesignFormPhotos/Classic/IMG_3059.JPEG",
@@ -41,39 +41,16 @@ const TabbingDesign = () => {
             "/DesignFormPhotos/Classic/IMG_3067.JPEG",
             "/DesignFormPhotos/Classic/IMG_3068.JPEG",
         ],
-        Industrial: [
-            "/DesignFormPhotos/Industrial/IMG_3154.JPEG",
-            "/DesignFormPhotos/Industrial/IMG_3155.JPEG",
-            "/DesignFormPhotos/Industrial/IMG_3156.JPEG",
-            "/DesignFormPhotos/Industrial/IMG_3157.JPEG",
-            "/DesignFormPhotos/Industrial/IMG_3158.JPEG",
-            "/DesignFormPhotos/Industrial/IMG_3159.JPEG",
-            "/DesignFormPhotos/Industrial/IMG_3160.JPEG",
-            "/DesignFormPhotos/Industrial/IMG_3161.JPEG",
-            "/DesignFormPhotos/Industrial/IMG_3162.JPEG",
-            "/DesignFormPhotos/Industrial/IMG_3163.JPEG",
-        ],
-        Japandi: [
-            "/DesignFormPhotos/Japndi/IMG_3039.JPG",
-            "/DesignFormPhotos/Japndi/IMG_3040.JPG",
-            "/DesignFormPhotos/Japndi/IMG_3041.JPG",
-            "/DesignFormPhotos/Japndi/IMG_3042.JPG",
-            "/DesignFormPhotos/Japndi/IMG_3044.JPG",
-            "/DesignFormPhotos/Japndi/IMG_3045.JPG",
-            "/DesignFormPhotos/Japndi/IMG_3046.JPG",
-            "/DesignFormPhotos/Japndi/IMG_3047.JPG",
-            "/DesignFormPhotos/Japndi/IMG_3048.JPG",
-        ],
-        Meditrranean: [
-            "/DesignFormPhotos/Meditrranean/IMG_3135.JPEG",
-            "/DesignFormPhotos/Meditrranean/IMG_3136.JPEG",
-            "/DesignFormPhotos/Meditrranean/IMG_3137.JPEG",
-            "/DesignFormPhotos/Meditrranean/IMG_3138.JPEG",
-            "/DesignFormPhotos/Meditrranean/IMG_3139.JPEG",
-            "/DesignFormPhotos/Meditrranean/IMG_3140.JPEG",
-            "/DesignFormPhotos/Meditrranean/IMG_3141.JPEG",
-            "/DesignFormPhotos/Meditrranean/IMG_3142.JPEG",
-            "/DesignFormPhotos/Meditrranean/IMG_3143.JPEG",
+        Newclassic: [
+            "/DesignFormPhotos/Newclassic/IMG_3079.JPEG",
+            "/DesignFormPhotos/Newclassic/IMG_3080.JPEG",
+            "/DesignFormPhotos/Newclassic/IMG_3081.JPEG",
+            "/DesignFormPhotos/Newclassic/IMG_3082.JPEG",
+            "/DesignFormPhotos/Newclassic/IMG_3083.JPEG",
+            "/DesignFormPhotos/Newclassic/IMG_3084.JPEG",
+            "/DesignFormPhotos/Newclassic/IMG_3085.JPEG",
+            "/DesignFormPhotos/Newclassic/IMG_3086.JPEG",
+            "/DesignFormPhotos/Newclassic/IMG_3087.JPEG",
         ],
         Minimalism: [
             "/DesignFormPhotos/Minimalism/IMG_3022.JPEG",
@@ -87,28 +64,27 @@ const TabbingDesign = () => {
             "/DesignFormPhotos/Minimalism/IMG_3030.JPEG",
             "/DesignFormPhotos/Minimalism/IMG_3031.JPEG",
         ],
-        Modern: [
-            "/DesignFormPhotos/Modern/IMG_3110.JPEG",
-            "/DesignFormPhotos/Modern/IMG_3111.JPEG",
-            "/DesignFormPhotos/Modern/IMG_3112.JPEG",
-            "/DesignFormPhotos/Modern/IMG_3113.JPEG",
-            "/DesignFormPhotos/Modern/IMG_3114.JPEG",
-            "/DesignFormPhotos/Modern/IMG_3115.JPEG",
-            "/DesignFormPhotos/Modern/IMG_3116.JPEG",
-            "/DesignFormPhotos/Modern/IMG_3117.JPEG",
-            "/DesignFormPhotos/Modern/IMG_3118.JPEG",
-            "/DesignFormPhotos/Modern/IMG_3120.JPEG",
+        Meditrranean: [
+            "/DesignFormPhotos/Meditrranean/IMG_3135.JPEG",
+            "/DesignFormPhotos/Meditrranean/IMG_3136.JPEG",
+            "/DesignFormPhotos/Meditrranean/IMG_3137.JPEG",
+            "/DesignFormPhotos/Meditrranean/IMG_3138.JPEG",
+            "/DesignFormPhotos/Meditrranean/IMG_3139.JPEG",
+            "/DesignFormPhotos/Meditrranean/IMG_3140.JPEG",
+            "/DesignFormPhotos/Meditrranean/IMG_3141.JPEG",
+            "/DesignFormPhotos/Meditrranean/IMG_3142.JPEG",
+            "/DesignFormPhotos/Meditrranean/IMG_3143.JPEG",
         ],
-        Newclassic: [
-            "/DesignFormPhotos/Newclassic/IMG_3079.JPEG",
-            "/DesignFormPhotos/Newclassic/IMG_3080.JPEG",
-            "/DesignFormPhotos/Newclassic/IMG_3081.JPEG",
-            "/DesignFormPhotos/Newclassic/IMG_3082.JPEG",
-            "/DesignFormPhotos/Newclassic/IMG_3083.JPEG",
-            "/DesignFormPhotos/Newclassic/IMG_3084.JPEG",
-            "/DesignFormPhotos/Newclassic/IMG_3085.JPEG",
-            "/DesignFormPhotos/Newclassic/IMG_3086.JPEG",
-            "/DesignFormPhotos/Newclassic/IMG_3087.JPEG",
+        Japandi: [
+            "/DesignFormPhotos/Japndi/IMG_3039.JPG",
+            "/DesignFormPhotos/Japndi/IMG_3040.JPG",
+            "/DesignFormPhotos/Japndi/IMG_3041.JPG",
+            "/DesignFormPhotos/Japndi/IMG_3042.JPG",
+            "/DesignFormPhotos/Japndi/IMG_3044.JPG",
+            "/DesignFormPhotos/Japndi/IMG_3045.JPG",
+            "/DesignFormPhotos/Japndi/IMG_3046.JPG",
+            "/DesignFormPhotos/Japndi/IMG_3047.JPG",
+            "/DesignFormPhotos/Japndi/IMG_3048.JPG",
         ],
         Scandinavian: [
             "/DesignFormPhotos/Scandinavian/IMG_3195.JPEG",
@@ -123,6 +99,32 @@ const TabbingDesign = () => {
             "/DesignFormPhotos/Scandinavian/IMG_3204.JPEG",
             "/DesignFormPhotos/Scandinavian/IMG_3205.JPEG",
         ],
+        Andalusian: [
+            "/DesignFormPhotos/Bohemian/IMG_3174.JPEG",
+            "/DesignFormPhotos/Bohemian/IMG_3175.JPEG",
+            "/DesignFormPhotos/Bohemian/IMG_3176.JPEG",
+            "/DesignFormPhotos/Bohemian/IMG_3177.JPEG",
+            "/DesignFormPhotos/Bohemian/IMG_3178.JPEG",
+            "/DesignFormPhotos/Bohemian/IMG_3180.JPEG",
+            "/DesignFormPhotos/Bohemian/IMG_3181.JPEG",
+            "/DesignFormPhotos/Bohemian/IMG_3182.JPEG",
+            "/DesignFormPhotos/Bohemian/IMG_3183.JPEG",
+            "/DesignFormPhotos/Bohemian/IMG_3184.JPEG",
+        ],
+        
+        Industrial: [
+            "/DesignFormPhotos/Industrial/IMG_3154.JPEG",
+            "/DesignFormPhotos/Industrial/IMG_3155.JPEG",
+            "/DesignFormPhotos/Industrial/IMG_3156.JPEG",
+            "/DesignFormPhotos/Industrial/IMG_3157.JPEG",
+            "/DesignFormPhotos/Industrial/IMG_3158.JPEG",
+            "/DesignFormPhotos/Industrial/IMG_3159.JPEG",
+            "/DesignFormPhotos/Industrial/IMG_3160.JPEG",
+            "/DesignFormPhotos/Industrial/IMG_3161.JPEG",
+            "/DesignFormPhotos/Industrial/IMG_3162.JPEG",
+            "/DesignFormPhotos/Industrial/IMG_3163.JPEG",
+        ],  
+        
     };
     const [activeDesignTab, setActiveDesignTab] = useState("personal");
     const [showModal, setShowModal] = useState(false);
@@ -454,50 +456,7 @@ const TabbingDesign = () => {
                                 >
                                     <div className="personal-info-box building-info-box">
                                         <Row>
-                                            <Col md={12} lg={6}>
-                                                <Form.Group className="mb-3 radio-btn">
-                                                    <Form.Label className="p-type">
-                                                        {t("ProjectInfoForm.project_type")}
-                                                    </Form.Label>
-                                                    <Form.Check
-                                                        inline
-                                                        type="radio"
-                                                        id="designResidential"
-                                                        label={t("ProjectInfoForm.residential")}
-                                                        name="project_type"
-                                                        value="residential"
-                                                        checked={
-                                                            designForm.project_type === "residential"
-                                                        }
-                                                        onChange={(e) =>
-                                                            setDesignForm({
-                                                                ...designForm,
-                                                                project_type: e.target.value,
-                                                            })
-                                                        }
-                                                    />
-                                                    <Form.Check
-                                                        inline
-                                                        type="radio"
-                                                        id="designCommercial"
-                                                        label={t("ProjectInfoForm.commmercial")}
-                                                        name="project_type"
-                                                        value="commercial"
-                                                        checked={designForm.project_type === "commercial"}
-                                                        onChange={(e) =>
-                                                            setDesignForm({
-                                                                ...designForm,
-                                                                project_type: e.target.value,
-                                                            })
-                                                        }
-                                                    />
-                                                    {designErrors.project_type && (
-                                                        <small className="text-danger">
-                                                            {designErrors.project_type}
-                                                        </small>
-                                                    )}
-                                                </Form.Group>
-                                            </Col>
+                                            
 
                                             <Col md={12} lg={6}>
                                                 <Form.Group className="mb-3" controlId="designArea">
@@ -551,7 +510,50 @@ const TabbingDesign = () => {
                                                     )}
                                                 </Form.Group>
                                             </Col>
-
+                                            <Col md={12} lg={6}>
+                                                <Form.Group className="mb-3 radio-btn">
+                                                    <Form.Label className="p-type">
+                                                        {t("ProjectInfoForm.project_type")}
+                                                    </Form.Label>
+                                                    <Form.Check
+                                                        inline
+                                                        type="radio"
+                                                        id="designResidential"
+                                                        label={t("ProjectInfoForm.residential")}
+                                                        name="project_type"
+                                                        value="residential"
+                                                        checked={
+                                                            designForm.project_type === "residential"
+                                                        }
+                                                        onChange={(e) =>
+                                                            setDesignForm({
+                                                                ...designForm,
+                                                                project_type: e.target.value,
+                                                            })
+                                                        }
+                                                    />
+                                                    <Form.Check
+                                                        inline
+                                                        type="radio"
+                                                        id="designCommercial"
+                                                        label={t("ProjectInfoForm.commmercial")}
+                                                        name="project_type"
+                                                        value="commercial"
+                                                        checked={designForm.project_type === "commercial"}
+                                                        onChange={(e) =>
+                                                            setDesignForm({
+                                                                ...designForm,
+                                                                project_type: e.target.value,
+                                                            })
+                                                        }
+                                                    />
+                                                    {designErrors.project_type && (
+                                                        <small className="text-danger">
+                                                            {designErrors.project_type}
+                                                        </small>
+                                                    )}
+                                                </Form.Group>
+                                            </Col>
                                             <Col md={12} lg={6}>
                                                 <Form.Group className="mb-3 radio-btn">
                                                     <Form.Label className="p-type">

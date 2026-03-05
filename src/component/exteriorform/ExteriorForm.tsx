@@ -77,7 +77,7 @@ function ExteriorForm() {
       "/DesignFormPhotos/Meditrranean/IMG_3142.JPEG",
       "/DesignFormPhotos/Meditrranean/IMG_3143.JPEG",
     ],
-    Bohemian: [
+    Andalusian: [
       "/DesignFormPhotos/Bohemian/IMG_3174.JPEG",
       "/DesignFormPhotos/Bohemian/IMG_3175.JPEG",
       "/DesignFormPhotos/Bohemian/IMG_3176.JPEG",

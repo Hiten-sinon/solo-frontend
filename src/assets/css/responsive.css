@@ -835,6 +835,12 @@
   .carousel-control-prev{
     top: 43%;
   }
+  .team-image {
+        height: 500px;
+    }
+        .team-content {
+        margin-top: 0px;
+    }
 }
 
 @media (max-width: 575px) {
