@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react'
-import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom'
 import Homepage from './page/Homepage'
 import Header from './component/layout/Header'
 import Footer from './component/layout/Footer'
@@ -24,6 +24,17 @@ import './App.css'
 import './assets/css/style.css'
 import './assets/css/responsive.css'
 import Careerpage from './page/Careerpage'
+
+const ScrollToTop: React.FC = () => {
+  const { pathname } = useLocation()
+
+  useEffect(() => {
+    window.scrollTo({ top: 0, left: 0, behavior: 'auto' })
+  }, [pathname])
+
+  return null
+}
+
 const App: React.FC = () => {
   useEffect(() => {
     AOS.init({
@@ -35,6 +46,7 @@ const App: React.FC = () => {
   return (
     <>
       <BrowserRouter>
+      <ScrollToTop />
       <Header />
        <ToastContainer/>
       <Routes>
