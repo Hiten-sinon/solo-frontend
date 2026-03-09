@@ -1370,12 +1370,12 @@ body {
   display: inline-block;
   font-family: var(--font-family-tertiary);
   font-weight: 400;
-  margin-bottom: 25px;
+  margin-bottom: 15px;
 }
 
 .blog-text p {
   color: var(--text-teal);
-  font-size: 20px;
+  font-size: 14px;
   margin-bottom: 0;
   font-family: var(--font-family-tertiary);
   font-weight: 300;
