@@ -46,17 +46,17 @@ const Footer: React.FC = () => {
                 alt="footer logo"
                 loading="lazy"
               />
-              {/* <h4>
+              <h4>
                 {i18n.language === "ar"
                   ? footerData?.heading_ar
                   : footerData?.heading_en}
               </h4>
 
-              <Button className="btn btn-teal">
+              {/* <Button className="btn btn-teal">
                 {i18n.language === "ar"
                   ? footerData?.button_name_ar
                   : footerData?.button_name_en}
-              </Button> */}
+              </Button>  */}
             </div>
           </Col>
 
